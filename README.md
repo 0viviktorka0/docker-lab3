@@ -230,3 +230,4 @@ services:
 ![Консоль Задачи 5 — часть 2](task5/2.png)
 ![Консоль Задачи 5 — часть 3](task5/3.png)
 ![Portainer Inspect](<task5/2026-12-20_02-16-02.png>)
+![Portainer Stack](task5/stack.png)
