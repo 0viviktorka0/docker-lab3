@@ -36,7 +36,7 @@ docker push viviktorka/custom-nginx:1.0.0
 ```
 
 **Ссылка на репозиторий Docker Hub:**  
-https://hub.docker.com/r/viviktorka/custom-nginx/general
+https://hub.docker.com/repository/docker/viviktorka/custom-nginx/general
 
 ---
 
